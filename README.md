@@ -1,26 +1,43 @@
-# Lucky Restaurant — biryani website
+# Lucky Restaurant Website
 
-React + Vite + TypeScript · GSAP/ScrollTrigger · Lenis · Lucide
+A premium, modern restaurant website designed and developed to enhance the restaurant's digital presence through elegant design, intuitive navigation, and engaging user experiences.
 
-    npm install
-    npm run dev
-    npm run build
+## Project Overview
 
-## Photos
-Your food photos are in `public/photos/<key>.webp`; keys and alt text are in `src/lib/photos.json`.
-To swap one, save a new file with the same name. Room, bar and spice photos still load from images.unsplash.com.
+This project focuses on creating a sophisticated online presence for a restaurant, combining modern web technologies with thoughtful UI/UX design. The website showcases the restaurant's identity, menu, food photography, and overall dining experience.
 
-## Fill in `src/config.ts`
-Phone, WhatsApp, email, address, hours, menu, prices, reviews and the booking endpoint.
-Anything left empty hides or adapts (reviews section stays hidden until real reviews exist).
-Bookings: set `reservation.endpoint` (Formspree/Web3Forms/your API) or `contact.whatsapp`.
-Until one is set the form says booking isn't connected — it never fakes a confirmation.
+## Key Features
 
-## Design
-Black base with saffron, chilli and emerald scenes (tokens at the top of `src/styles.css`). Headings are Anton, accents
-Cormorant Garamond, body Manrope. Motion is GSAP ScrollTrigger (scrubbed, so it reverses). Offers are in `config.ts`.
+- Premium and visually refined user interface
+- Fully responsive design across desktop, tablet, and mobile
+- Smooth scrolling and interactive animations
+- Interactive food gallery with engaging visual transitions
+- Restaurant story and brand presentation
+- Elegant menu presentation
+- User-friendly navigation and contact section
+- Optimized performance and smooth interactions
 
-## Menu and ordering
-Dishes and prices (₹) are in `src/config.ts`; the prices and Popular / Chef’s special labels are samples.
-Set `contact.whatsapp` (or `ordering.endpoint`) so orders reach you. Until then nothing is sent.
-To give a dish without a photo one, save it as `public/photos/menu/<dish-name-with-dashes>.webp`, e.g. `butter-chicken.webp`.
+## Technologies Used
+
+- React
+- TypeScript
+- Vite
+- CSS
+- GSAP
+
+## Design & Development
+
+The website was designed with a focus on visual storytelling, modern aesthetics, responsive layouts, and seamless interactions. Every section was carefully developed to create a consistent brand experience across different screen sizes.
+
+## Project Objective
+
+To help restaurants establish a strong digital presence, showcase their offerings professionally, and provide customers with an engaging online experience.
+
+## Developer
+
+**Preethi Pamula**  
+Freelance Web Developer
+
+Specializing in modern website development, responsive UI/UX, SEO optimization, and digital solutions for businesses.
+
+**Building digital experiences that help businesses grow.**
